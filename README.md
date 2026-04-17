@@ -17,19 +17,22 @@ A minimal Retrieval-Augmented Generation (RAG) app:
 
 ## Setup
 
-### 1) Create and activate a virtual environment (Windows PowerShell)
+You can use **uv** or plain **pip**. Both are supported.
+
+### Option A (recommended): uv
+
+```bash
+uv venv
+.\.venv\Scripts\Activate.ps1
+uv sync
+```
+
+### Option B: pip
 
 ```bash
 python -m venv .venv
-.venv\Scripts\Activate.ps1
+.\.venv\Scripts\Activate.ps1
 python -m pip install --upgrade pip
-```
-
-### 2) Install dependencies
-
-This repo uses `pyproject.toml`, so a normal pip install works:
-
-```bash
 pip install .
 ```
 
